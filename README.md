@@ -18,7 +18,7 @@ https://veroraofficial.com
 
 ## Follow VERORA
 
-- Instagram
-- Pinterest
-- Facebook
-- YouTube
+- Instagram : https://www.instagram.com/veroraofficial/
+- Pinterest : https://www.pinterest.com/shopverora/
+- Facebook : https://www.facebook.com/veroraofficial
+- YouTube : https://www.youtube.com/@veroraofficial
